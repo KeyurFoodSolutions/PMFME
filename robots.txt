@@ -1,0 +1,5 @@
+User-agent: *
+
+Allow: /
+
+Sitemap: https://keyurfoodsolutions.github.io/PMFME/sitemap.xml
